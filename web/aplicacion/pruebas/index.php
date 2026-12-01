@@ -37,6 +37,9 @@ function cuerpo()
         <li>
             <a href="pagformulario.php">Prueba de formularios</a>
         </li>
+        <li>
+            <a href="prue_bd.php">Prueba de base de datos</a>
+        </li>
     </ul>
     <main class="contenidoPrincipal">
         Elemento de pruebas
